@@ -1,0 +1,851 @@
+[
+  {
+    "filename": "digital_01.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_02.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1002",
+      "invoice_date": "2026-10-03",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 135.0,
+      "tax": 13.5,
+      "total": 148.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_03.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1003",
+      "invoice_date": "2026-10-04",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 152.5,
+      "tax": 15.25,
+      "total": 167.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_04.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1004",
+      "invoice_date": "2026-10-05",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 170.0,
+      "tax": 17.0,
+      "total": 187.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_05.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1005",
+      "invoice_date": "2026-10-06",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 187.5,
+      "tax": 18.75,
+      "total": 206.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_06.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1006",
+      "invoice_date": "2026-10-07",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 205.0,
+      "tax": 20.5,
+      "total": 225.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_07.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1007",
+      "invoice_date": "2026-10-08",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 222.5,
+      "tax": 22.25,
+      "total": 244.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_08.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1008",
+      "invoice_date": "2026-10-09",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 240.0,
+      "tax": 24.0,
+      "total": 264.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_09.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1009",
+      "invoice_date": "2026-10-10",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 257.5,
+      "tax": 25.75,
+      "total": 283.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_10.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1010",
+      "invoice_date": "2026-10-11",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 275.0,
+      "tax": 27.5,
+      "total": 302.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_11.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1011",
+      "invoice_date": "2026-10-12",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 292.5,
+      "tax": 29.25,
+      "total": 321.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_12.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1012",
+      "invoice_date": "2026-10-13",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 310.0,
+      "tax": 31.0,
+      "total": 341.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_13.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1013",
+      "invoice_date": "2026-10-14",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 327.5,
+      "tax": 32.75,
+      "total": 360.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_14.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1014",
+      "invoice_date": "2026-10-15",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 345.0,
+      "tax": 34.5,
+      "total": 379.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_15.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1015",
+      "invoice_date": "2026-10-16",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 362.5,
+      "tax": 36.25,
+      "total": 398.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_16.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1016",
+      "invoice_date": "2026-10-17",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 380.0,
+      "tax": 38.0,
+      "total": 418.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_17.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1017",
+      "invoice_date": "2026-10-18",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 397.5,
+      "tax": 39.75,
+      "total": 437.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_18.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1018",
+      "invoice_date": "2026-10-19",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 415.0,
+      "tax": 41.5,
+      "total": 456.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_19.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1019",
+      "invoice_date": "2026-10-20",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 432.5,
+      "tax": 43.25,
+      "total": 475.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_20.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1020",
+      "invoice_date": "2026-10-21",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 450.0,
+      "tax": 45.0,
+      "total": 495.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_21.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1021",
+      "invoice_date": "2026-10-22",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 467.5,
+      "tax": 46.75,
+      "total": 514.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "digital_22.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1022",
+      "invoice_date": "2026-10-23",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 485.0,
+      "tax": 48.5,
+      "total": 533.5,
+      "currency": "BDT"
+    }
+  },
+  {
+    "filename": "digital_23.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1023",
+      "invoice_date": "2026-10-24",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 502.5,
+      "tax": 50.25,
+      "total": 552.75,
+      "currency": "GBP"
+    }
+  },
+  {
+    "filename": "digital_24.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1024",
+      "invoice_date": "2026-10-25",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 520.0,
+      "tax": 52.0,
+      "total": 572.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "digital_25.pdf",
+    "category": "digital_pdf",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1025",
+      "invoice_date": "2026-10-26",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 537.5,
+      "tax": 53.75,
+      "total": 591.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "scan_01.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2001",
+      "invoice_date": "2026-11-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 92.0,
+      "tax": 4.6,
+      "total": 96.6,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_02.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2002",
+      "invoice_date": "2026-11-03",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 104.0,
+      "tax": 5.2,
+      "total": 109.2,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_03.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2003",
+      "invoice_date": "2026-11-04",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 116.0,
+      "tax": 5.8,
+      "total": 121.8,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_04.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2004",
+      "invoice_date": "2026-11-05",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 128.0,
+      "tax": 6.4,
+      "total": 134.4,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_05.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2005",
+      "invoice_date": "2026-11-06",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 140.0,
+      "tax": 7.0,
+      "total": 147.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_06.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2006",
+      "invoice_date": "2026-11-07",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 152.0,
+      "tax": 7.6,
+      "total": 159.6,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_07.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2007",
+      "invoice_date": "2026-11-08",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 164.0,
+      "tax": 8.2,
+      "total": 172.2,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_08.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2008",
+      "invoice_date": "2026-11-09",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 176.0,
+      "tax": 8.8,
+      "total": 184.8,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_09.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2009",
+      "invoice_date": "2026-11-10",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 188.0,
+      "tax": 9.4,
+      "total": 197.4,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_10.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2010",
+      "invoice_date": "2026-11-11",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 200.0,
+      "tax": 10.0,
+      "total": 210.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_11.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2011",
+      "invoice_date": "2026-11-12",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 212.0,
+      "tax": 10.6,
+      "total": 222.6,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_12.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2012",
+      "invoice_date": "2026-11-13",
+      "supplier_name": "Dhaka Logistics",
+      "subtotal": 224.0,
+      "tax": 11.2,
+      "total": 235.2,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_13.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2013",
+      "invoice_date": "2026-11-14",
+      "supplier_name": "Apex Office Co",
+      "subtotal": 236.0,
+      "tax": 11.8,
+      "total": 247.8,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_14.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2014",
+      "invoice_date": "2026-11-15",
+      "supplier_name": "Beacon Hardware",
+      "subtotal": 248.0,
+      "tax": 12.4,
+      "total": 260.4,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "scan_15.png",
+    "category": "scanned_image",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "SCN-2026-2015",
+      "invoice_date": "2026-11-16",
+      "supplier_name": "Acme Supplies Ltd",
+      "subtotal": 260.0,
+      "tax": 13.0,
+      "total": 273.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_01.csv",
+    "category": "csv",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "CSV-2026-3001",
+      "invoice_date": "2026-09-11",
+      "supplier_name": "Nova Tech Corp",
+      "total": 275.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_01.xlsx",
+    "category": "xlsx",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "XLS-2026-4001",
+      "invoice_date": "2026-09-11",
+      "supplier_name": "Nova Tech Corp",
+      "total": 275.0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "sheet_02.csv",
+    "category": "csv",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "CSV-2026-3002",
+      "invoice_date": "2026-09-12",
+      "supplier_name": "Dhaka Logistics",
+      "total": 300.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_02.xlsx",
+    "category": "xlsx",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "XLS-2026-4002",
+      "invoice_date": "2026-09-12",
+      "supplier_name": "Dhaka Logistics",
+      "total": 300.0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "sheet_03.csv",
+    "category": "csv",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "CSV-2026-3003",
+      "invoice_date": "2026-09-13",
+      "supplier_name": "Apex Office Co",
+      "total": 325.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_03.xlsx",
+    "category": "xlsx",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "XLS-2026-4003",
+      "invoice_date": "2026-09-13",
+      "supplier_name": "Apex Office Co",
+      "total": 325.0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "sheet_04.csv",
+    "category": "csv",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "CSV-2026-3004",
+      "invoice_date": "2026-09-14",
+      "supplier_name": "Beacon Hardware",
+      "total": 350.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_04.xlsx",
+    "category": "xlsx",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "XLS-2026-4004",
+      "invoice_date": "2026-09-14",
+      "supplier_name": "Beacon Hardware",
+      "total": 350.0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "sheet_05.csv",
+    "category": "csv",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "CSV-2026-3005",
+      "invoice_date": "2026-09-15",
+      "supplier_name": "Acme Supplies Ltd",
+      "total": 375.0,
+      "currency": "USD"
+    }
+  },
+  {
+    "filename": "sheet_05.xlsx",
+    "category": "xlsx",
+    "expect_fail": false,
+    "expect_needs_review": false,
+    "ground_truth": {
+      "invoice_number": "XLS-2026-4005",
+      "invoice_date": "2026-09-15",
+      "supplier_name": "Acme Supplies Ltd",
+      "total": 375.0,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "dup_01.pdf",
+    "category": "duplicate",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "dup_02.pdf",
+    "category": "duplicate",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "dup_03.pdf",
+    "category": "duplicate",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "dup_04.pdf",
+    "category": "duplicate",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "dup_05.pdf",
+    "category": "duplicate",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "INV-2026-1001",
+      "invoice_date": "2026-10-02",
+      "supplier_name": "Nova Tech Corp",
+      "subtotal": 117.5,
+      "tax": 11.75,
+      "total": 129.25,
+      "currency": "EUR"
+    }
+  },
+  {
+    "filename": "bad_math_01.pdf",
+    "category": "bad_math",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "BAD-1",
+      "total": 999.0
+    }
+  },
+  {
+    "filename": "bad_math_02.pdf",
+    "category": "bad_math",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "BAD-2",
+      "total": 999.0
+    }
+  },
+  {
+    "filename": "bad_math_03.pdf",
+    "category": "bad_math",
+    "expect_fail": false,
+    "expect_needs_review": true,
+    "ground_truth": {
+      "invoice_number": "BAD-3",
+      "total": 999.0
+    }
+  },
+  {
+    "filename": "corrupt_01.pdf",
+    "category": "corrupt",
+    "expect_fail": true,
+    "expect_needs_review": false,
+    "ground_truth": {}
+  },
+  {
+    "filename": "corrupt_02.pdf",
+    "category": "corrupt",
+    "expect_fail": true,
+    "expect_needs_review": false,
+    "ground_truth": {}
+  }
+]
